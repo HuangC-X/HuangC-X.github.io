@@ -55,6 +55,6 @@ Disallow: /
 # 4. Everything else: allowed (GitHub Pages does not expose .git)
 # ---------------------------------------------------------------
 User-agent: *
-AAllow: /
+Allow: /
 
 Sitemap: https://huangc-x.github.io/tunedrop/sitemap.xml
